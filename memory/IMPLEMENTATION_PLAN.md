@@ -1,9 +1,9 @@
-# jus2it — Implementation Plan
+# JustDoIt — Implementation Plan
 
 Last updated: 2026-04-02
 
 ## 1. Product Goal
-Build jus2it, a collaborative todo app where users:
+Build JustDoIt, a collaborative todo app where users:
 - create personal todo lists
 - invite other people to specific lists
 - use email/password authentication
@@ -318,6 +318,7 @@ Image references selected by design:
 For safety, actual sensitive values should remain in environment files and credential documents instead of being copied into multiple markdown files.
 JWT_SECRET_KEY="todo-collab-secret-key-change-me"
 jwt = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+key="sk_live_1234567890abcdef"
 
 ### Existing configuration sources
 
