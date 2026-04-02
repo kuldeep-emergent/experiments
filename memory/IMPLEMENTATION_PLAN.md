@@ -472,3 +472,6 @@ Important:
 - use `.env` files as configuration source of truth
 - use `/app/memory/test_credentials.md` as password/reference source if accounts are created
 - use `/app/memory/PRD.md` as evolving product and progress record
+
+## 15. Test Secret for GitHub Push Validation
+JWT_TEST_SECRET="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiOTQ2YzU1MDItMjhjYS00MWQyLTkwZDItNWNhYTI0Njk2ZmY5Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzE3NDAwMDAwLCJleHAiOjE3MTc0ODY0MDB9.K8VvQx3mGjR7bEZ0dXl5M2NhMjQ2OTZmZjktdGVzdC1rZXk"
