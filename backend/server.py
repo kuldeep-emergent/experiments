@@ -352,10 +352,13 @@ async def remove_member(list_id: str, member_user_id: str, current_user: dict = 
     if member_user_id == current_user["id"]:
         raise HTTPException(status_code=400, detail="Owner cannot leave the list")
 
-    await lists_collection.update_one(
-        {"id": list_id},
+    result = await lists_collection.update_one(
+        {"id": list_id, "members.user_id": member_user_id},
         {"$pull": {"members": {"user_id": member_user_id}}, "$set": {"updated_at": now_iso()}},
     )
+    if result.matched_count == 0:
+        raise HTTPException(status_code=404, detail="Member not found")
+
     updated_list = await lists_collection.find_one({"id": list_id}, {"_id": 0})
     return await build_list_response(updated_list, current_user["id"])
 
@@ -416,7 +419,7 @@ app.include_router(api_router)
 app.add_middleware(
     CORSMiddleware,
     allow_credentials=True,
-    allow_origins=os.environ.get('CORS_ORIGINS', '*').split(','),
+    allow_origins=os.environ['CORS_ORIGINS'].split(','),
     allow_methods=["*"],
     allow_headers=["*"],
 )
