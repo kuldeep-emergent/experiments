@@ -1,9 +1,9 @@
-# Collaborative Todo App — Implementation Plan
+# JustDoIt — Implementation Plan
 
 Last updated: 2026-04-02
 
 ## 1. Product Goal
-Build a collaborative todo app where users:
+Build JustDoIt, a collaborative todo app where users:
 - create personal todo lists
 - invite other people to specific lists
 - use email/password authentication

@@ -22,10 +22,10 @@ export default function Sidebar({
           <div className="flex items-start justify-between gap-4">
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500" data-testid="sidebar-brand-overline">
-                FlowBoard
+                JustDoIt
               </p>
               <h2 className="font-[Cabinet_Grotesk] text-3xl font-black tracking-[-0.05em] text-zinc-950" data-testid="sidebar-brand-heading">
-                Todo control room
+                Collaborative tasks
               </h2>
             </div>
             <Button

@@ -1,4 +1,4 @@
-# PRD — Collaborative Todo App
+# PRD — JustDoIt
 
 Last updated: 2026-04-02
 
@@ -43,10 +43,12 @@ create a todo app where people can collaborate
 - Invitation model: pending invite by email activates automatically when that email signs up
 - Response strategy: exclude Mongo `_id` from all returned documents
 - Styling direction: Swiss / high-contrast minimal system from `/app/design_guidelines.json`
+- Product name: JustDoIt
 
 ## What’s Been Implemented
 
 ### 2026-04-02
+- Renamed the product branding to `JustDoIt` across the UI, browser title, and project documentation
 - Added backend authentication helpers in `/app/backend/auth.py`
 - Added Pydantic schemas in `/app/backend/schemas.py`
 - Replaced starter API with collaborative todo backend in `/app/backend/server.py`
