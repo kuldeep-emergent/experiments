@@ -326,7 +326,7 @@ key="sk_live_1234567890abcdef"
 Path:
 - `/app/backend/.env`
 
-Required keys:
+Required keys:  
 - `MONGO_URL`
 - `DB_NAME`
 - `CORS_ORIGINS`
