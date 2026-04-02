@@ -1,0 +1,161 @@
+{
+  "theme": "light",
+  "archetype": "4_swiss_and_high_contrast",
+  "archetype_description": "Authority, Clarity, Truth. Focus on functionality with strict typography, generous spacing, and monochrome base punctuated by a bold International Klein Blue accent. Ideal for task management and dense data applications.",
+  "typography": {
+    "fonts": {
+      "headings": "Cabinet Grotesk",
+      "body": "Manrope",
+      "mono": "JetBrains Mono"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter leading-none text-zinc-950",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight leading-tight text-zinc-950",
+      "h3": "text-xl sm:text-2xl font-semibold tracking-tight leading-snug text-zinc-950",
+      "h4": "text-lg sm:text-xl font-medium tracking-tight text-zinc-950",
+      "body": "text-base font-normal leading-relaxed text-zinc-800",
+      "small_label": "text-xs font-bold uppercase tracking-[0.2em] text-zinc-500"
+    },
+    "rules": [
+      "NEVER use generic fonts like Inter, Roboto, or Open Sans for headings.",
+      "Headings must have tight tracking and tight line-height.",
+      "Body text must be highly legible with relaxed line-height.",
+      "Overlines and small status labels must be uppercase with wide tracking (0.2em)."
+    ]
+  },
+  "color_palette": {
+    "background": {
+      "app": "#FAFAFA",
+      "surface": "#FFFFFF",
+      "surface_hover": "#F4F4F5",
+      "surface_active": "#E4E4E7"
+    },
+    "text": {
+      "primary": "#09090B",
+      "secondary": "#52525B",
+      "tertiary": "#A1A1AA",
+      "inverse": "#FFFFFF"
+    },
+    "border": {
+      "default": "#E4E4E7",
+      "focus": "#002FA7",
+      "divider": "#F4F4F5"
+    },
+    "brand": {
+      "primary": "#002FA7",
+      "primary_hover": "#002075",
+      "danger": "#E11D48",
+      "danger_hover": "#BE123C",
+      "success": "#10B981"
+    },
+    "rules": [
+      "Use 'Tinted Grey' (zinc tailwind palette) instead of pure grayscale.",
+      "The UI should be 95% monochrome. Color (International Klein Blue and Signal Red) exists ONLY to guide action.",
+      "Hover state text colors MUST be explicitly defined (e.g., hover:bg-zinc-900 hover:text-white).",
+      "Ensure minimum 4.5:1 contrast ratio for text."
+    ]
+  },
+  "layout_spacing": {
+    "system": "Generous Spacing Philosophy combined with 'Control Room' Grid",
+    "dashboard_grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "marketing_grid": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8 lg:gap-12",
+    "padding": {
+      "container_internal": "p-6 md:p-8",
+      "section_vertical": "py-20 md:py-32"
+    },
+    "rules": [
+      "Grid items must be direct children of the grid container.",
+      "Mobile-first responsive grids.",
+      "Optical alignment over geometrical alignment.",
+      "Containers with a border MUST have generous internal padding (p-6 or p-8) to avoid text collision.",
+      "Override default stretch behavior on grid with align-items: start, then add align-self: stretch to items needing it."
+    ]
+  },
+  "component_rules": {
+    "surface_strategy": "Grid Borders (The 'Technical' Look) + Flat Geometry",
+    "cards": {
+      "background": "bg-white",
+      "border": "border border-zinc-200",
+      "radius": "rounded-none md:rounded-sm",
+      "shadow": "shadow-none",
+      "hover": "hover:-translate-y-1 hover:shadow-sm hover:border-zinc-300 transition-all duration-200"
+    },
+    "buttons": {
+      "primary": "bg-[#002FA7] text-white hover:bg-[#002075] rounded-sm font-semibold tracking-wide transition-colors",
+      "secondary": "bg-white border border-zinc-200 text-zinc-900 hover:bg-zinc-50 rounded-sm font-medium transition-colors",
+      "ghost": "bg-transparent text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 rounded-sm transition-colors"
+    },
+    "inputs": {
+      "style": "bg-white border-zinc-200 rounded-sm focus:ring-2 focus:ring-[#002FA7]/20 focus:border-[#002FA7] transition-all"
+    },
+    "navigation": {
+      "header": "bg-white/80 backdrop-blur-xl border-b border-zinc-200 sticky top-0 z-50",
+      "rules": "Must have visible navigation links on desktop, never hide entirely behind a hamburger menu."
+    },
+    "shadcn_overrides": [
+      "Strip out 'Vercel-look' soft shadows.",
+      "Reduce border-radius significantly (rounded-sm or rounded-none).",
+      "Do NOT overuse the Card component for everything; use dense list structures for tasks.",
+      "Override default heights if content requires it (e.g., h-auto for tabs)."
+    ]
+  },
+  "interaction_motion": {
+    "transitions": "transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, border-color 0.2s ease",
+    "hover_states": "All interactive elements MUST have distinct hover states.",
+    "list_animations": "Use staggered entrance animations for task lists (e.g., Framer Motion).",
+    "rules": [
+      "Respect prefers-reduced-motion.",
+      "Never use transition-all. Be specific.",
+      "Micro-interactions should be functional and snappy, not long and decorative."
+    ]
+  },
+  "media_and_icons": {
+    "icons": {
+      "library": "@phosphor-icons/react",
+      "weight": "regular",
+      "installation": "yarn add @phosphor-icons/react",
+      "rules": "Use Phosphor icons for a sharp, dense, professional dashboard feel."
+    },
+    "images": {
+      "hero_collaboration": {
+        "url": "https://static.stage-images.emergentagent.com/jobs/f8dcbe41-265f-4875-a4ed-8fe0da8325f3/images/8467d570633fb2932d59d78e7238a6768eeb7b66d636a88182068b818eb7e419.png",
+        "description": "3D rendering of floating geometric shapes representing task organization with Klein blue accents.",
+        "usage": "Use as the primary hero graphic on the landing page or login split-screen."
+      },
+      "empty_state_tasks": {
+        "url": "https://static.stage-images.emergentagent.com/jobs/f8dcbe41-265f-4875-a4ed-8fe0da8325f3/images/68b1d40cf2dfc279e0e0a1a0836018f31f06398c262321a4dfb6972103fd8b9a.png",
+        "description": "Minimalist flat lay of a clean structured workspace with negative space.",
+        "usage": "Use for the 'No Tasks' or 'Empty Project' state to inspire organization."
+      },
+      "auth_background": {
+        "url": "https://images.pexels.com/photos/1029622/pexels-photo-1029622.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Clean white abstract architecture with sharp lines.",
+        "usage": "Use as a full-bleed side image for the split-screen auth/login page."
+      }
+    },
+    "rules": [
+      "Images must not exceed 80vh on mobile devices.",
+      "NEVER use placeholder services (via.placeholder.com, etc.).",
+      "Images placed behind text MUST have appropriate scrims/overlays for contrast."
+    ]
+  },
+  "testing_attributes": {
+    "rules": [
+      "All interactive and key informational elements MUST include a data-testid attribute.",
+      "Use kebab-case, role-based naming (e.g., data-testid='create-task-button', data-testid='login-submit')."
+    ]
+  },
+  "instructions_to_main_agent": {
+    "frontend_stack": "React, Tailwind CSS, Framer Motion, Phosphor Icons, Shadcn UI.",
+    "fonts_setup": "Import Cabinet Grotesk and Manrope from Google Fonts or Fontshare into the index.html or global CSS.",
+    "execution_sequence": [
+      "1. Apply Tailwind configuration (colors, fonts, border radii).",
+      "2. Build custom UI components mirroring the 'Swiss & High-Contrast' brutalist minimal aesthetic (sharp edges, monochrome logic).",
+      "3. Implement the Auth Screen utilizing the provided architectural background image.",
+      "4. Build the task dashboard using the 'Control Room' grid system, ensuring empty states utilize the provided empty state image.",
+      "5. Apply staggered micro-interactions using framer-motion.",
+      "6. Ensure all interactive parts have data-testid."
+    ],
+    "critical_reminders": "DO NOT USE Inter for headings. DO NOT use generic Vercel soft-shadows. Maintain maximum contrast. Ensure strict visual hierarchy. Apply data-testid to everything."
+  }
+}
