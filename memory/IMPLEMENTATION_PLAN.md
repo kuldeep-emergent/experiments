@@ -316,6 +316,7 @@ Image references selected by design:
 ## 9. Secrets, Passwords, and Configuration Reference
 
 For safety, actual sensitive values should remain in environment files and credential documents instead of being copied into multiple markdown files.
+JWT_SECRET_KEY="todo-collab-secret-key-change-me"
 
 ### Existing configuration sources
 
