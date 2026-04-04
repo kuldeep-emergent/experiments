@@ -1,0 +1,169 @@
+{
+  "project_name": "Pets E-Commerce with Razorpay",
+  "domain": "E-Commerce",
+  "theme": "light",
+  "archetype": "6 (Vibrant Play)",
+  "emotional_tone": "Warm, playful, trustworthy, energetic, and pet-friendly",
+  "design_rules": {
+    "colors": {
+      "background": {
+        "base": "#FFFAF5",
+        "alt": "#FFF4E6",
+        "card": "#FFFFFF",
+        "nav": "rgba(255, 255, 255, 0.75)"
+      },
+      "primary": {
+        "main": "#FF7A00",
+        "hover": "#E66A00",
+        "foreground": "#FFFFFF"
+      },
+      "secondary": {
+        "blue": "#33A1FD",
+        "pink": "#FF8FA3",
+        "yellow": "#FFD166",
+        "mint": "#48E5C2"
+      },
+      "text": {
+        "primary": "#1A1D20",
+        "secondary": "#4A5568",
+        "muted": "#A0AEC0"
+      },
+      "border": {
+        "subtle": "#F0E7DF",
+        "focus": "#FF7A00"
+      }
+    },
+    "typography": {
+      "headings": {
+        "font_family": "Fredoka, sans-serif",
+        "sizes": {
+          "h1": "text-5xl sm:text-6xl tracking-tight leading-none",
+          "h2": "text-3xl sm:text-4xl tracking-tight",
+          "h3": "text-2xl sm:text-3xl",
+          "h4": "text-xl font-medium"
+        },
+        "weight": "font-semibold to font-bold"
+      },
+      "body": {
+        "font_family": "Nunito, sans-serif",
+        "sizes": {
+          "large": "text-lg",
+          "base": "text-base",
+          "small": "text-sm",
+          "tiny": "text-xs uppercase tracking-[0.2em]"
+        },
+        "weight": "font-normal to font-medium"
+      }
+    },
+    "spacing_and_layout": {
+      "philosophy": "Generous Spacing Philosophy. Use p-8 to p-12 for containers.",
+      "grid_system": "Mode A: The Tetris Grid for Hero/Featured. Mobile-first grid-cols-1.",
+      "radii": "rounded-3xl for main cards, rounded-full for buttons and pills to emphasize playfulness.",
+      "alignment": "Optical alignment over geometrical. Center hero text if asymmetrical layout follows, otherwise left-align dense product details."
+    },
+    "surfaces_and_micro_themes": {
+      "header": "Glassmorphism: backdrop-blur-xl bg-white/75 with a 1px delicate inner stroke (border-white/40). z-50 sticky.",
+      "cards": "Neumorphism & Clay look: Flat solid backgrounds (white) with soft, vibrant ambient shadow shadow-[0_8px_30px_rgba(255,122,0,0.08)] and hover lift (-translate-y-2).",
+      "footer": "Contrast Shift: Deep Navy (#1A1D20) background with bright pastel text, massive py-20 spacing."
+    },
+    "motion_and_interactions": {
+      "hover": "All interactive elements must have transition-transform duration-300 ease-out. Cards lift up, buttons scale up slightly (scale-105).",
+      "entrance": "Staggered fade-up for product grids using framer-motion.",
+      "scroll": "Lenis smooth scrolling is MANDATORY to give premium momentum."
+    }
+  },
+  "component_instructions": {
+    "buttons": "Pill-shaped (rounded-full), heavy horizontal padding (px-8 py-3). Use primary color for main CTA, soft pastel backgrounds for secondary.",
+    "inputs": "Shadcn inputs heavily customized: rounded-2xl, h-12, border-subtle, focus:ring-2 focus:ring-primary/50.",
+    "product_cards": "Image container max-h-64 with bg-alt. Content padded with p-6. Add-to-cart button prominent.",
+    "cart_drawer": "Use Shadcn Sheet. Smooth sliding, clear total breakdown, prominent Razorpay checkout button.",
+    "marquee": "Use react-fast-marquee for a 'Living Texture' editorial ribbon showing 'Free Shipping over $50 • Fresh Treats • Happy Pets' in secondary colors."
+  },
+  "media": {
+    "instructions_to_main_agent": "Use ONLY these URLs. Do not use placehold.it or dummyimage.com. Use specific categories as keys.",
+    "hero": [
+      {
+        "url": "https://static.stage-images.emergentagent.com/jobs/e4c07835-6a61-4718-afb5-db2dbb6416a1/images/747f95d7ec56f6d0b3aed4aad0b99a056cad1a67eb0e97ddadb88ff5e9a4db93.png",
+        "alt": "Playful photo of golden retriever and orange cat on yellow background"
+      }
+    ],
+    "banners": [
+      {
+        "url": "https://static.stage-images.emergentagent.com/jobs/e4c07835-6a61-4718-afb5-db2dbb6416a1/images/e2cdfd9c6e0bc5d991bb95c54448999c21ce8038f10012716bda87eccbbdefd0.png",
+        "alt": "Abstract playful 3D shapes"
+      }
+    ],
+    "products": [
+      {
+        "category": "toys",
+        "url": "https://static.stage-images.emergentagent.com/jobs/e4c07835-6a61-4718-afb5-db2dbb6416a1/images/792af95e669a204168c84d1f75afbe68efa6a5de009dc53c79154b2943d50b61.png",
+        "alt": "Colorful modern dog toy bone and tennis ball"
+      },
+      {
+        "category": "food",
+        "url": "https://static.stage-images.emergentagent.com/jobs/e4c07835-6a61-4718-afb5-db2dbb6416a1/images/362d985418cc4628a957f1ab9ac80af985fa9cd530c3240f2634b98f032c096d.png",
+        "alt": "Premium bag of organic dog food on mint green background"
+      },
+      {
+        "category": "treats",
+        "url": "https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxkb2clMjB0cmVhdHN8ZW58MHx8fHwxNzc1MjkyMDE3fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Multicolored dog bone toys and treats"
+      },
+      {
+        "category": "cat_tree",
+        "url": "https://images.unsplash.com/photo-1642394443976-974f8f6186b6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwyfHxjYXQlMjB0cmVlJTIwdG93ZXJ8ZW58MHx8fHwxNzc1MjkyMDE4fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Black and white cat on a scratching post"
+      },
+      {
+        "category": "bird_feeder",
+        "url": "https://images.unsplash.com/photo-1645520718646-9d96088a055e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxiaXJkJTIwc2VlZCUyMGZlZWRlcnxlbnwwfHx8fDE3NzUyOTIwMTl8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Bird perched on a feeder"
+      },
+      {
+        "category": "aquarium",
+        "url": "https://images.unsplash.com/photo-1592072467526-0506c6530493?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwyfHxhcXVhcml1bSUyMGZpc2glMjB0YW5rfGVufDB8fHx8MTc3NTI5MjAyMHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Goldfish swimming in an aquarium"
+      }
+    ],
+    "pets": [
+      {
+        "url": "https://images.pexels.com/photos/18702336/pexels-photo-18702336.jpeg",
+        "alt": "Cute kooikerhondje dog looking up"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1689202067148-60e2ebb8cf2b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxjdXRlJTIwZG9nJTIwbG9va2luZyUyMHVwfGVufDB8fHx8MTc3NTI5MTk5OXww&ixlib=rb-4.1.0&q=85",
+        "alt": "Brown and white dog in lush green field"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8408085/pexels-photo-8408085.jpeg",
+        "alt": "Cute black and white kitten playing"
+      },
+      {
+        "url": "https://images.pexels.com/photos/1521370/pexels-photo-1521370.jpeg",
+        "alt": "Playful Russian Blue cat in garden"
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://images.unsplash.com/photo-1496200186974-4293800e2c20?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NzUyMjA4MzJ8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Slack logo"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NzUyMjA4MzJ8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Mercedes logo"
+      }
+    ]
+  },
+  "testing_and_accessibility": {
+    "data_testid_rule": "ALL interactive and key informational elements MUST include a data-testid attribute.",
+    "contrast": "Text over images MUST have text-shadow for WCAG AA compliance. Use high contrast for active states.",
+    "reduced_motion": "Respect prefers-reduced-motion for all framer-motion animations."
+  },
+  "required_libraries": [
+    "framer-motion",
+    "lucide-react",
+    "lenis",
+    "react-fast-marquee",
+    "sonner"
+  ]
+}
